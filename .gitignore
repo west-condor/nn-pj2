@@ -1,0 +1,15 @@
+data/
+*.gz
+*.pth
+*.pt
+*.pkl
+*.model
+*.log
+*.rtf
+__pycache__/
+*.pyc
+.DS_Store
+reports/figures/*.png
+reports_part1/figures/*.png
+reports/models/*.txt
+reports_part1/models/*.txt
